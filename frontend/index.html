@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512' fill='none'><rect x='16' y='16' width='480' height='480' rx='108' fill='%23FFFFFF' stroke='%23E2E8F0' stroke-width='16' /><g transform='translate(66 66) scale(0.95)'><path d='M100.95 107.95H179.05V165.15A21 21 0 0 1 158.05 186.15H122.95A22 22 0 0 0 100.95 208.15V248.25A33 33 0 0 0 133.95 281.25H180.25A32 32 0 0 1 212.25 313.25V392.45H134.45A33.5 33.5 0 0 1 100.95 358.95V314.25A33 33 0 0 0 67.95 281.25H6.15V209.15A23 23 0 0 1 29.15 186.15H78.95A22 22 0 0 0 100.95 164.15Z' fill='%23006DB2' /><path d='M220.75 7.55H279.15A20 20 0 0 1 299.15 27.55V61.25A22 22 0 0 0 321.15 83.25H370.85A23 23 0 0 1 393.85 106.25V154.45A23.5 23.5 0 0 1 370.35 177.95H321.65A22.5 22.5 0 0 0 299.15 200.45V272.45H225.65A21.5 21.5 0 0 1 204.15 250.95V199.45A21.5 21.5 0 0 1 225.65 177.95H277.15A22 22 0 0 0 299.15 155.95V107.25A24 24 0 0 0 275.15 83.25H241.25A20.5 20.5 0 0 1 220.75 62.75Z' fill='%2300ADE7' /><path d='M44.95 51.85H90.45A10.5 10.5 0 0 1 100.95 62.35V107.95H55.45A10.5 10.5 0 0 1 44.95 97.45Z' fill='%238E171B' /><path d='M299.15 272.45H344.65A10.5 10.5 0 0 1 355.15 282.95V328.55H309.65A10.5 10.5 0 0 1 299.15 318.05Z' fill='%23EDBB1A' /></g></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="SI TUAH - Sistem Informasi Terpadu untuk Analitik dan Hasil | Diskominfo Kota Dumai" />
+    <link rel="dns-prefetch" href="https://tile.openstreetmap.org">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+    <title>SI TUAH – Sistem Informasi Terpadu untuk Analitik dan Hasil | Kota Dumai</title>
+    <style>
+      @font-face {
+        font-family: 'Inter Fallback';
+        src: local('Arial'), local('Segoe UI');
+        ascent-override: 90.2%;
+        descent-override: 22.48%;
+        line-gap-override: 0%;
+        size-adjust: 107.4%;
+      }
+      body {
+        margin: 0;
+        background-color: #EFF4F9;
+        color: #1F2937;
+        font-family: 'Inter', 'Inter Fallback', system-ui, -apple-system, sans-serif;
+      }
+      #initial-loader {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+        background: #EFF4F9;
+      }
+      .shell-header {
+        height: 64px;
+        background: #2160A6;
+        display: flex;
+        align-items: center;
+        padding: 0 24px;
+        gap: 12px;
+        color: #FFFFFF;
+        box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+      }
+      .shell-logo {
+        width: 36px;
+        height: 36px;
+        border-radius: 10px;
+        background: #FFFFFF;
+        padding: 4px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        box-sizing: border-box;
+      }
+      .shell-body {
+        flex: 1;
+        max-width: 1680px;
+        width: 100%;
+        margin: 0 auto;
+        padding: 20px 24px;
+        box-sizing: border-box;
+      }
+      .shell-hero {
+        height: 164px;
+        border-radius: 16px;
+        background: linear-gradient(90deg, #2160A6 0%, #1B4F8B 50%, #163F70 100%);
+        opacity: 0.18;
+        margin-bottom: 24px;
+      }
+      .shell-grid {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 14px;
+      }
+      .shell-card {
+        height: 140px;
+        border-radius: 12px;
+        background: #FFFFFF;
+        border: 1px solid #E2E8F0;
+      }
+      @media (max-width: 1024px) {
+        .shell-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      }
+      @media (max-width: 640px) {
+        .shell-grid { grid-template-columns: 1fr; }
+      }
+    </style>
+  </head>
+  <body class="bg-surface-bg text-body-dark font-sans antialiased min-h-screen">
+    <div id="root">
+      <div id="initial-loader" aria-busy="true" aria-label="Memuat SI TUAH">
+        <div class="shell-header">
+          <div class="shell-logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" width="28" height="28" aria-hidden="true">
+              <path d="M100.95 107.95H179.05V165.15A21 21 0 0 1 158.05 186.15H122.95A22 22 0 0 0 100.95 208.15V248.25A33 33 0 0 0 133.95 281.25H180.25A32 32 0 0 1 212.25 313.25V392.45H134.45A33.5 33.5 0 0 1 100.95 358.95V314.25A33 33 0 0 0 67.95 281.25H6.15V209.15A23 23 0 0 1 29.15 186.15H78.95A22 22 0 0 0 100.95 164.15Z" fill="#006DB2" />
+              <path d="M220.75 7.55H279.15A20 20 0 0 1 299.15 27.55V61.25A22 22 0 0 0 321.15 83.25H370.85A23 23 0 0 1 393.85 106.25V154.45A23.5 23.5 0 0 1 370.35 177.95H321.65A22.5 22.5 0 0 0 299.15 200.45V272.45H225.65A21.5 21.5 0 0 1 204.15 250.95V199.45A21.5 21.5 0 0 1 225.65 177.95H277.15A22 22 0 0 0 299.15 155.95V107.25A24 24 0 0 0 275.15 83.25H241.25A20.5 20.5 0 0 1 220.75 62.75Z" fill="#00ADE7" />
+              <path d="M44.95 51.85H90.45A10.5 10.5 0 0 1 100.95 62.35V107.95H55.45A10.5 10.5 0 0 1 44.95 97.45Z" fill="#8E171B" />
+              <path d="M299.15 272.45H344.65A10.5 10.5 0 0 1 355.15 282.95V328.55H309.65A10.5 10.5 0 0 1 299.15 318.05Z" fill="#EDBB1A" />
+            </svg>
+          </div>
+          <div style="display:flex;flex-direction:column;">
+            <span style="font-size:16px;font-weight:700;line-height:1.1;letter-spacing:-0.02em;">SI TUAH</span>
+            <span style="font-size:11px;color:rgba(255,255,255,0.85);margin-top:2px;">Kota Dumai · Sistem Informasi Terpadu</span>
+          </div>
+        </div>
+        <div class="shell-body">
+          <div class="shell-hero"></div>
+          <div class="shell-grid">
+            <div class="shell-card"></div>
+            <div class="shell-card"></div>
+            <div class="shell-card"></div>
+            <div class="shell-card"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var p = location.pathname;
+        if (p !== '/login' && p !== '/akses-ditolak') {
+          window.__SI_TUAH_AUTH_PREFETCH__ = fetch('/api/auth/me', {
+            credentials: 'include',
+            headers: { Accept: 'application/json' },
+          });
+        }
+      })();
+    </script>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

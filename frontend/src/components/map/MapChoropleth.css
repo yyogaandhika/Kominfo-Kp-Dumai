@@ -1,0 +1,13 @@
+/* Leaflet map custom tooltip & popup tweaks */
+.leaflet-popup-content-wrapper {
+  border-radius: 10px !important;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.leaflet-tooltip {
+  border-radius: 6px !important;
+  border: 1px solid #e2e8f0 !important;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1) !important;
+  font-family: 'Inter', 'Inter Fallback', system-ui, sans-serif !important;
+  font-size: 12px !important;
+}

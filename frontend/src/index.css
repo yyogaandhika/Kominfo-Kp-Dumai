@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  @media (min-width: 1280px) {
+    html {
+      font-size: 17.5px;
+    }
+  }
+
+  html, body {
+    @apply bg-surface-bg text-body-dark font-sans;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    scroll-behavior: smooth;
+  }
+
+  /* Custom subtle smooth scrollbar */
+  ::-webkit-scrollbar {
+    width: 7px;
+    height: 7px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f5f9;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 9999px;
+    transition: background-color 0.2s ease;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+  }
+}
+
+@layer components {
+  /* Reusable Card style matching design spec (12px radius, thin border, soft shadow) */
+  .card-container {
+    @apply bg-surface-card rounded-card border border-surface-border shadow-card transition-all duration-200;
+  }
+
+  .card-container-hover {
+    @apply card-container hover:shadow-card-hover hover:-translate-y-0.5;
+  }
+
+  /* Standard form inputs */
+  .form-input {
+    @apply w-full px-3.5 py-2.5 bg-white border border-gray-300 rounded-lg text-sm text-body-dark placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all duration-150;
+  }
+
+  .form-label {
+    @apply block text-xs font-semibold text-gray-700 uppercase tracking-wider mb-1.5;
+  }
+
+  /*
+   * Kontrol form standar aplikasi (dipakai di semua halaman fitur).
+   * Skala tipografi: judul halaman text-xl · judul bagian text-base ·
+   * isi/kontrol text-sm · keterangan/meta text-xs.
+   */
+  .control {
+    @apply h-9 w-full rounded-lg border border-gray-300 bg-white px-3 text-sm text-gray-900 placeholder:text-gray-400 transition-colors focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20;
+  }
+
+  .control-select {
+    @apply control cursor-pointer pr-8;
+  }
+
+  .control-label {
+    @apply mb-1.5 block text-sm font-medium text-gray-700;
+  }
+
+  .control-hint {
+    @apply mt-1 block text-xs text-gray-500;
+  }
+}
+
+.page-landing,
+.page-enter {
+  /* Hindari transform/animasi di wrapper halaman besar agar LCP langsung stabil */
+  opacity: 1;
+}
+
+/* GPU-composited top progress bar on route transition (no layout/width thrashing) */
+@keyframes routeProgressBar {
+  0% {
+    transform: scaleX(0);
+    opacity: 1;
+  }
+  60% {
+    transform: scaleX(0.78);
+    opacity: 1;
+  }
+  90% {
+    transform: scaleX(0.95);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0;
+  }
+}
+
+.route-progress-bar {
+  transform-origin: left center;
+  will-change: transform, opacity;
+  animation: routeProgressBar 0.35s cubic-bezier(0.1, 0.8, 0.25, 1) forwards;
+}
+
+/* High-visibility toast notification entrance */
+@keyframes toastSlideIn {
+  0% {
+    opacity: 0;
+    transform: translate3d(20px, -8px, 0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+}
+
+.animate-toast-in {
+  animation: toastSlideIn 0.22s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
